@@ -1,6 +1,8 @@
 # Pampa Garage — site de desenvolvimento
 
-Site estático bilíngue (PT-BR / EN). Publique no GitHub Pages a partir da raiz da branch `main`.
+**Acesse o site:** [jcdigitalstudio.github.io/pampa-garage-site](https://jcdigitalstudio.github.io/pampa-garage-site/)
+
+O site apresenta o Pampa Garage em português e inglês, com imagens da oficina, estudos do mundo, sistemas de mecânica, progresso do desenvolvimento e um diário de atualizações. Ele é publicado pelo GitHub Pages a partir da branch `main`.
 
 ## Publicar atualizações
 
