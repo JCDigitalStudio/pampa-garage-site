@@ -1,0 +1,8 @@
+[
+  {
+    "date": "2026-12-14",
+    "category": {"pt": "Diário de desenvolvimento", "en": "Development log"},
+    "title": {"pt": "Bem-vindo ao diário do Pampa Garage", "en": "Welcome to the Pampa Garage devlog"},
+    "body": {"pt": "Este espaço reúne o progresso real do projeto: oficina, peças, simulação do motor e o mundo em construção. Novas atualizações serão publicadas aqui conforme o desenvolvimento avançar.", "en": "This space brings together real project progress: the workshop, parts, engine simulation, and the world under construction. New updates will appear here as development moves forward."}
+  }
+]
